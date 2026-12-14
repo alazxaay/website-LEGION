@@ -1,0 +1,64 @@
+/* Keranjang: tombol bulat di kartu laptop dan tombol keranjang melayang. */
+
+.kartu-laptop { position: relative; }
+
+.tombol-bulat {
+  position: absolute;
+  top: 1.25rem;
+  right: 1.25rem;
+  z-index: 2;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 1px solid var(--color-garis-kuat);
+  background: var(--color-permukaan);
+  color: var(--color-primer);
+  box-shadow: 0 2px 8px rgba(15, 26, 48, 0.18);
+  cursor: pointer;
+  font: inherit;
+  transition: background-color 0.15s, color 0.15s;
+}
+.tombol-bulat:hover { background: var(--color-primer); color: var(--color-primer-teks); }
+.tombol-bulat:focus-visible,
+.keranjang-bulat:focus-visible { outline: 3px solid var(--color-primer); outline-offset: 3px; }
+
+.keranjang-bulat {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 50;
+  width: 3.5rem;
+  height: 3.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--color-primer);
+  color: var(--color-primer-teks);
+  box-shadow: 0 4px 14px rgba(15, 26, 48, 0.3);
+}
+.keranjang-bulat:hover { background: var(--color-primer-hover); text-decoration: none; }
+.keranjang-bulat svg { width: 1.5rem; height: 1.5rem; }
+
+.keranjang-bulat-jumlah {
+  position: absolute;
+  top: -0.3rem;
+  right: -0.3rem;
+  min-width: 1.5rem;
+  height: 1.5rem;
+  padding: 0 0.35rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  border: 2px solid var(--color-permukaan);
+  background: var(--color-bahaya);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1;
+}
